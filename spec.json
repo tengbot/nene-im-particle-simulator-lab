@@ -1,0 +1,50 @@
+{
+  "name": "Particle Simulator \u2014 States of Matter & Heat Lab",
+  "url": "https://nene.im/particle-simulator",
+  "brand": "I'm Nene",
+  "cost": "100% free, zero login",
+  "runtime": "Pure browser Canvas (no external APIs or tracking)",
+  "temperature_c_range": [
+    -50,
+    150
+  ],
+  "kelvin_formula": "K = C + 273.15",
+  "chamber_volume_pct": {
+    "min_tight": 40,
+    "mid": 70,
+    "max_open": 100
+  },
+  "molecule_counts": [
+    36,
+    64
+  ],
+  "presets": [
+    {
+      "label": "Ice",
+      "temp_c": -20
+    },
+    {
+      "label": "Liquid",
+      "temp_c": 25
+    },
+    {
+      "label": "Boiling",
+      "temp_c": 100
+    },
+    {
+      "label": "Superheated",
+      "temp_c": 140
+    }
+  ],
+  "live_readouts": [
+    "Phase State (Solid Ice / Liquid Water / Gas Steam)",
+    "Temperature (C and K)",
+    "Relative Pressure (atm)",
+    "Average Kinetic Energy",
+    "Wall Hits / sec (collision rate)"
+  ],
+  "references": [
+    "NIST Chemistry WebBook",
+    "IUPAC Gold Book"
+  ]
+}
